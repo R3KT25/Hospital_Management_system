@@ -321,7 +321,6 @@ def hospital_report(patient_list, doctor_list):
 def main():
     print("\n==============================")
     print("  HOSPITAL MANAGEMENT SYSTEM")
-    print("  DHA Suffa University")
     print("==============================")
 
     patients = load_patients_from_file()
